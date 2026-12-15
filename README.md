@@ -21,8 +21,8 @@ The teachers do not overlap between splits. Features are standardized inside eac
 
 We used five-fold cross-validation grouped by teacher to choose settings, then selected the final classifier by validation macro-F1. Macro-F1 gives each class equal weight. We also report accuracy and MAE, where MAE measures how many rating levels a prediction is off by.
 
-| Model | 
-|---|---|
+| Model|
+|---:|
 | Logistic regression | C = 0.01, 0.1, 1, 10 |
 | Random forest | 100 trees; maximum depth = 5, 10, unlimited |
 | Simple neural network | 16 hidden units; L2 penalty = 0.001, 0.1 |
