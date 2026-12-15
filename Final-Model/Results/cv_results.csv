@@ -1,0 +1,6 @@
+model,cv_macro_f1,cv_macro_f1_sd,cv_mae,evaluation
+Logistic regression,0.7276,0.0072,0.2867,grouped_cv
+Random forest,0.7209,0.0077,0.2941,grouped_cv
+Simple neural net,0.7198,0.0117,0.2958,grouped_cv
+MLP,0.7210,0.0084,0.2952,grouped_cv
+Linear regression + cutoffs,0.7317,0.0110,0.2828,training_oof_fitted_cutoffs

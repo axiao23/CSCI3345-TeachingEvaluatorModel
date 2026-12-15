@@ -1,0 +1,9 @@
+feature set,n_features,cv_macro_f1
+All 32 features,32,0.7276
+Without overall_interaction_score,31,0.7257
+Without the 5 engineered features,27,0.7262
+Only the 5 engineered features,5,0.3507
+Only overall_interaction_score,1,0.6518
+Without classroom_communication_score,31,0.7261
+Only classroom_communication_score,1,0.5558
+First principal component only,1,0.7214

@@ -1,0 +1,8 @@
+model,type,macro_f1,accuracy,mae,f1_lo,f1_hi,mae_lo,mae_hi
+Majority class (baseline),baseline,0.0877,0.2808,1.0000,0.0829,0.0929,0.9709,1.0293
+Checkpoint baseline (untuned logistic regression),baseline,0.7239,0.7076,0.2952,0.7086,0.7383,0.2787,0.3113
+Logistic regression,classifier,0.7360,0.7211,0.2799,0.7200,0.7515,0.2634,0.2953
+Random forest,classifier,0.7261,0.7118,0.2892,0.7103,0.7427,0.2713,0.3061
+Simple neural net,classifier,0.7251,0.7113,0.2906,0.7091,0.7426,0.2726,0.3070
+MLP,classifier,0.7301,0.7141,0.2882,0.7135,0.7477,0.2703,0.3042
+Linear regression + cutoffs,side experiment,0.7378,0.7225,0.2789,0.7197,0.7554,0.2597,0.2980

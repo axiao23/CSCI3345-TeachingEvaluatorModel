@@ -1,0 +1,6 @@
+class,precision,recall,f1,true_count,predicted_count
+Poor,0.8756,0.7489,0.8073,235,201
+Needs Improvement,0.7021,0.6826,0.6922,397,386
+Average,0.6913,0.6970,0.6941,604,609
+Good,0.6556,0.7216,0.6870,546,601
+Excellent,0.8164,0.7832,0.7994,369,354

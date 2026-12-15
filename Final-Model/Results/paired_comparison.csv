@@ -1,0 +1,6 @@
+compared to,mean difference,ci_low,ci_high,final better in
+Checkpoint baseline (untuned logistic regression),0.0121,0.0041,0.0204,0.9980
+Random forest,0.0100,-0.0002,0.0193,0.9725
+Simple neural net,0.0110,0.0029,0.0196,0.9970
+MLP,0.0058,-0.0029,0.0145,0.9035
+Linear regression + cutoffs,-0.0018,-0.0101,0.0067,0.3410
