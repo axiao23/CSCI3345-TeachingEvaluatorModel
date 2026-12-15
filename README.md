@@ -1,13 +1,13 @@
 # Predicting Teaching Interaction Quality
 
 CSCI3345 Machine Learning, Fall 2026  
-Charles Ross, Audrey Xiao, Sydney Luciano
+Audrey Xiao, Charles Ross, Sydney Luciano
 
-We used classroom interaction data to predict five teaching-quality ratings: Poor, Needs Improvement, Average, Good, and Excellent. We compared logistic regression, random forest, and two neural networks. Our TA also suggested trying linear regression with cutoffs because the labels are ordered.
+We used classroom interaction data to predict five teaching-quality ratings: Poor, Needs Improvement, Average, Good, and Excellent. We compared logistic regression, random forest, and two neural networks, and simple linear regression with cutoffs.
 
 ## Data
 
-The [Teaching Interaction Quality dataset](https://www.kaggle.com/datasets/colabsss/teaching-interaction-quality-dataset) contains 15,000 records from 200 teachers. We used 27 original features and added five ratios or rates to account for differences in session length. Time values that exceeded the session length were capped. ID columns were excluded from the model inputs.
+The [Teaching Interaction Quality dataset](https://www.kaggle.com/datasets/colabsss/teaching-interaction-quality-dataset) contains 15,000 records from 200 teachers. We used 27 original features and added five ratios or rates (new features) to account for differences in session length. Time values that exceeded the session length were capped. ID columns were excluded from the model inputs.
 
 | Split | Records | Teachers |
 |---|---:|---:|
@@ -15,13 +15,13 @@ The [Teaching Interaction Quality dataset](https://www.kaggle.com/datasets/colab
 | Validation | 2,150 | 28 |
 | Test | 2,151 | 29 |
 
-Teachers do not overlap between splits. Features are standardized inside each model pipeline using only the training portion of each fold.
+The teachers do not overlap between splits. Features are standardized inside each model pipeline using only the training portion of each fold.
 
 ## Models and evaluation
 
 We used five-fold cross-validation grouped by teacher to choose settings, then selected the final classifier by validation macro-F1. Macro-F1 gives each class equal weight. We also report accuracy and MAE, where MAE measures how many rating levels a prediction is off by.
 
-| Model | Settings tried |
+| Model | 
 |---|---|
 | Logistic regression | C = 0.01, 0.1, 1, 10 |
 | Random forest | 100 trees; maximum depth = 5, 10, unlimited |
@@ -68,7 +68,7 @@ Run from the project folder with the original cleaned `data/train.csv`, `data/va
 The same code is also available as a Python script:
 
 ```bash
-python final_experiments.py
+python final_model.py
 ```
 
-Both versions keep the original plotting code, including the learning curve, score overlap, cutoff-distance accuracy, test comparison, confusion matrix, SHAP importance, and SHAP beeswarm. SHAP is included in the requirements. The saved CSVs keep the original rows and use four decimal places for scores.
+for inquires reach out to xiaoau@bc.edu, luciansy@bc.edu, rosshr@bc.edu
