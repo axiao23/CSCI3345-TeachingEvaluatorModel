@@ -60,15 +60,10 @@ There are a few limits to these results. We do not know how the ratings were ass
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook final_experiments.ipynb
+jupyter python final_model.ipynb
 ```
 
 Run from the project folder with the original cleaned `data/train.csv`, `data/val.csv`, and `data/test.csv` files. The data splits are not bundled here. The notebook saves tables and figures as it runs.
 
-The same code is also available as a Python script:
-
-```bash
-python final_model.py
-```
 
 for inquires reach out to xiaoau@bc.edu, luciansy@bc.edu, rosshr@bc.edu
