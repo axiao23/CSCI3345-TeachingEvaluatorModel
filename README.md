@@ -63,7 +63,7 @@ pip install -r requirements.txt
 jupyter python final_model.ipynb
 ```
 
-Run from the project folder with the original cleaned `data/train.csv`, `data/val.csv`, and `data/test.csv` files. The data splits are not bundled here. The notebook saves tables and figures as it runs.
+Run from the project folder with the data downloaded. See the Data folder. `data/train.csv`, `data/val.csv`, and `data/test.csv` files. The notebook should save tables and figures as it runs.
 
 
 for inquires reach out to xiaoau@bc.edu, luciansy@bc.edu, rosshr@bc.edu
